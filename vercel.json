@@ -1,0 +1,21 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "gollah.top"
+        }
+      ],
+      "destination": "https://www.gollah.top/:path*",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/postback-:provider",
+      "destination": "/api/postback?provider=:provider"
+    }
+  ]
+}
